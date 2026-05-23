@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio UI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page-wrapper">
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="container work-bg" id="container">
+    <div class="top-space"></div>
+    <div class="hero">
+      <img class="profile-img" src="profile.jpeg" alt="">
+
+      <h1 class="name">Sarim Hasan</h1>
+
+      <div class="role">
+        Building Scalable Android apps with clean architecture
+      </div>
+
+      <nav class="social-links" aria-label="Social and contact links">
+        <a href="mailto:Sarimhasan2022@gmail.com" class="social-link" aria-label="Email">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+        <a href="http://linkedin.com/in/sarimhasanprofes67" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/Sarim2022" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://leetcode.com/u/Sarimhasan2022/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+          <i class="fa-solid fa-code" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/Sarim2022/Personal_Portfolio/blob/main/updatedresume.pdf" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Download resume" download>
+          <i class="fa-solid fa-download" aria-hidden="true"></i>
+        </a>
+      </nav>
+
+      <div class="experience-timeline-scroll">
+        <div class="experience-timeline">
+        <div class="milestone">
+          <div class="year">2022</div>
+          <div class="title">Started B.Tech</div>
+        </div>
+        <div class="line" aria-hidden="true"></div>
+        <div class="milestone">
+          <div class="year">2025</div>
+          <div class="title">Join internship <br> As Android Dev</div>
+        </div>
+        <div class="line" aria-hidden="true"></div>
+        <div class="milestone">
+          <div class="year">2026</div>
+          <div class="title">Work at Paytm <br>Btech complete</div>
+        </div>
+      </div>
+      </div>
+
+      <div class="tabs">
+
+
+
+        <button class="tab active" onclick="changeTab('work', this)">
+
+          <span class="tab-text">Work</span>
+
+          <img src="code.png" class="tab-icon" alt="">
+
+        </button>
+
+        <button class="tab" onclick="changeTab('labs', this)">
+
+          <span class="tab-text">Skills</span>
+
+          <img src="brain.png" class="tab-icon" alt="">
+
+        </button>
+
+        <button class="tab" onclick="changeTab('about', this)">
+
+          <span class="tab-text">About</span>
+
+          <img src="person.png" class="tab-icon" alt="">
+
+        </button>
+
+      </div>
+
+    </div>
+  
+    <div class="content-wrapper">
+
+      <div class="tab-content active" id="work">
+        <div class="projects-grid">
+
+          <div class="proj-card" onclick="window.open('https://hamdardcampus-production.up.railway.app/', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro1.png" alt="Jamiahub" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Jamiahub</p>
+              <p class="proj-desc">Find notes, assignments and all in one place</p>
+              <div class="proj-chips">
+                <span class="pchip">Next.js</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" onclick="window.open('https://chatbotinitial-app.vercel.app', '_blank')">
+            <div class="proj-thumb"><img 
+  src="https://images.unsplash.com/photo-1662974770404-468fd9660389?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  alt="Chatbot Project"
+/></div>
+            <div class="proj-meta">
+              <p class="proj-title">chatbotinitial</p>
+              <p class="proj-desc">interactive chatbot working with gemini api key</p>
+              <div class="proj-chips">
+                <span class="pchip">Next.js , Api , Cursor</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" onclick="window.open('https://github.com/Sarim2022/SimplifIQ-Assignment', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro8.png" alt="leaDS" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Lead Automation tool</p>
+              <p class="proj-desc">AI Software Developer Intern Assessment</p>
+              <div class="proj-chips">
+                <span class="pchip">Next.js, AI , tailwindcss</span>
+              </div>
+            </div>
+          </div>
+         
+          <div class="proj-card" onclick="window.open('https://github.com/Sarim2022/chatbot-neuralnetwork', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro9.png" alt="leaDS" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Chatbot </p>
+              <p class="proj-desc">Acedemic Neural Network Assignment</p>
+              <div class="proj-chips">
+                <span class="pchip">Html , Css , Python , Flask</span>
+              </div>
+            </div>
+          </div>
+          
+
+          <div class="proj-card" onclick="window.open('https://github.com/Sarim2022/expensebuddy', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro2.png" alt="Money Manager" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Money Manager</p>
+              <p class="proj-desc">Track your expense, income and all in one place</p>
+              <div class="proj-chips">
+                <span class="pchip">Jetpack Compose</span>
+                <span class="pchip">Local Storage</span>
+                <span class="pchip">UI/UX</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card" onclick="window.open('https://projectworkethara-production.up.railway.app/login', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro3.png" alt="Company Web Portal" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Company Web Portal</p>
+              <p class="proj-desc">Admin and member portal for managing project tasks</p>
+              <div class="proj-chips">
+                <span class="pchip">Next.js</span>
+                <span class="pchip">Supabase</span>
+                <span class="pchip">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card" onclick="window.open('https://assignmentship-7mooqvufm-sarims-projects-805e00d1.vercel.app/', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro4.png" alt="Ship Assignment" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Ship Assignment</p>
+              <p class="proj-desc">Help students write handwritten assignments fast</p>
+              <div class="proj-chips">
+                <span class="pchip">HTML</span>
+                <span class="pchip">CSS</span>
+                <span class="pchip">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card" onclick="window.open('https://github.com/Sarim2022/seebazar-platform', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro5.png" alt="Seebazar" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Seebazar</p>
+              <p class="proj-desc">A combination of UrbanCompany + vendor + service app</p>
+              <div class="proj-chips">
+                <span class="pchip">Android</span>
+                <span class="pchip">Jetpack Compose</span>
+                <span class="pchip">Firebase</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card" onclick="window.open('https://github.com/Sarim2022/markme', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro6.png" alt="Online Attendance" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Online Attendance</p>
+              <p class="proj-desc">Mark your attendance in online mode for college</p>
+              <div class="proj-chips">
+                <span class="pchip">Kotlin</span>
+                <span class="pchip">XML</span>
+                <span class="pchip">Firebase</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card" onclick="window.open('https://github.com/Sarim2022/medremainders', '_blank')">
+            <div class="proj-thumb"><img src="projects/pro7.png" alt="Med Reminder" /></div>
+            <div class="proj-meta">
+              <p class="proj-title">Med Reminder</p>
+              <p class="proj-desc">A minimal app that reminds you of medicine and water</p>
+              <div class="proj-chips">
+                <span class="pchip">Kotlin</span>
+                <span class="pchip">XML</span>
+                <span class="pchip">Firebase</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="tab-content" id="labs">
+        <div class="skills-container">
+          
+          <div class="skills-group">
+            <span class="general-label">MOBILE DEVELOPMENT</span>
+            <div class="skills-list">
+              <div class="chip">Android</div>
+              <div class="chip">Kotlin</div>
+              <div class="chip">Java</div>
+              <div class="chip">Jetpack Compose</div>
+              <div class="chip">Automation Testing</div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <span class="general-label">BACKEND & DATABASE</span>
+            <div class="skills-list">
+              <div class="chip">Firebase</div>
+              <div class="chip">REST APIs</div>
+              <div class="chip">MySQL</div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <span class="general-label">CORE COMPETENCIES</span>
+            <div class="skills-list">
+              <div class="chip">DSA</div>
+              <div class="chip">Artificial Intelligence</div>
+              <div class="chip">Python</div>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <span class="general-label">TOOLS & LANGUAGES</span>
+            <div class="skills-list">
+              <div class="chip">HTML</div>
+              <div class="chip">CSS</div>
+              <div class="chip">Git</div>
+              <div class="chip">Cursor</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="tab-content" id="about">
+
+        <div class="about-section">
+
+          <span class="general-label section-heading">GENERAL</span>
+          <p class="about-text">
+            I’m Sarim, an Android Developer and Computer Science student at
+            Jamia Hamdard University, New Delhi. Currently interning at Paytm,
+            I work on scalable, production-level fintech applications focused on
+            performance, clean architecture, and seamless user experiences.
+
+            <br><br>
+            <span class="general-label section-heading">EXPERIENCE</span><br>
+            My experience includes building and maintaining Android features using
+            Kotlin, XML, and MVVM architecture, while integrating and optimizing
+            REST APIs for real-time payment and transaction workflows. I have worked
+            closely with backend, QA, and product teams in agile environments to
+            deliver reliable, high-impact features used in real-world applications.
+
+            <br><br>
+            <span class="general-label">CERTIFICATES</span>
+            <div class="certificates-container">
+              <a href="https://www.hackerrank.com/certificates/ff3b260398ab" target="_blank">
+                <img src="certificteimgs/java.png" alt="Java Certificate" class="cert-img">
+              </a>
+              
+              <a href="https://www.hackerrank.com/certificates/d65c6f07776e" target="_blank">
+                <img src="certificteimgs/python.png" alt="Python Certificate" class="cert-img">
+              </a>
+
+              <a href="https://www.hackerrank.com/certificates/aa7e7db73302" target="_blank">
+                <img src="certificteimgs/sql.png" alt="SQL Certificate" class="cert-img">
+              </a>
+              <a href="https://www.hackerrank.com/certificates/f8723c5c585a" target="_blank">
+                <img src="certificteimgs/PS.png" alt="Problem Solving Certificate" class="cert-img">
+              </a>
+              <a href="https://www.hackerrank.com/certificates/2ace36f7b651" target="_blank">
+                <img src="certificteimgs/SE.png" alt="Software Engineering Certificate" class="cert-img">
+              </a>
+            </div>
+
+            <span class="general-label">CONTACT</span>
+
+          <div class="link-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </span>
+            <a href="mailto:hello@iraklis.work">Sarimhasan2022@gmail.com</a>
+          </div>
+
+          <div class="link-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </span>
+            <a href="http://linkedin.com/in/sarimhasanprofes67">Linkedin.com/sarim</a>
+          </div>
+
+          <div class="link-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </span>
+            <a href="https://github.com/Sarim2022">github.com/sarim</a>
+          </div>
+          <div class="link-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </span>
+            <a href="https://leetcode.com/u/Sarimhasan2022/">leetcode.com/sarim</a>
+          </div>
+
+
+          <div class="link-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </span>
+            <a href="https://github.com/Sarim2022/Personal_Portfolio/blob/main/updatedresume.pdf">Check my resume</a>
+          </div>
+
+
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  </div>
+
+  <script src="ambient-bg.js"></script>
+  <script src="script.js"></script>
+
+
+
+</body>
+
+</html>

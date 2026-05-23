@@ -1,0 +1,44 @@
+Project work UI section
+
+Jamiahub web app
+use image : /project/pro1
+onclick link :  https://hamdardcampus-production.up.railway.app/
+desc : find notes ,Assignment and all in one place
+skills : Next.js
+
+
+Money Manager
+use image : /project/pro2
+onclick link : https://github.com/Sarim2022/expensebuddy
+desc : track you expense income and all in one place
+skills : Jetpack compose , Local storage , UI/UX
+
+CompanyWebportal
+use image : /project/pro3
+onclick link : https://projectworkethara-production.up.railway.app/login
+desc : admin and member portal for manage project task
+skills : Next.Js , Supabse , Cursor , PostgreSQL 
+
+Shipassignment
+use image : /project/pro4
+onclick link : https://assignmentship-7mooqvufm-sarims-projects-805e00d1.vercel.app/
+desc : help student to write handwritten assignment fast
+skills : Html CSS Javascript
+
+seebazar android app
+use image : /project/pro5
+onclick link : https://assignmentship-7mooqvufm-sarims-projects-805e00d1.vercel.app/
+desc : An combination of urbancompany+vendor+service 
+skills : android , jetpack compose , Firebase
+
+onlineattendence android app
+use image : /project/pro6
+onclick link : https://github.com/Sarim2022/markme
+desc : mark your attendence online mode for collage
+skills : kotlin xml firebase  UI
+
+medreminder android app
+use image : /project/pro7
+onclick link : https://github.com/Sarim2022/medremainders
+desc : an minimal app that remind of medicine and water
+skills : kotlin xml UI firebase
